@@ -1,0 +1,140 @@
+{
+  "title": "Editorial InDesign v4.0",
+  "brief": "Showcase of v3.1, v3.5, and v4.0 capabilities: native tables, galleries, enriched charts (line, stacked, funnel, SVG donut), modular blocks, and inline emphasis.",
+  "theme": "strategic-architectural",
+  "format": "16:9",
+  "narrative": "report",
+  "durationMinutes": 10,
+  "footer": "Editorial Suite v4.0",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "EDITORIAL SUITE v4.0",
+      "title": "Complete editorial production in Adobe InDesign",
+      "body": "Native **Parent Pages**, real tables, SVG charts, modular blocks, incremental *update_slide*, and IDML/interactive PDF export.",
+      "meta": "Windows COM + macOS JXA · Zero dependencies"
+    },
+    {
+      "kind": "section",
+      "number": "01",
+      "kicker": "CHAPTER ONE",
+      "title": "Tables, galleries, and enriched evidence",
+      "body": "New native archetypes with deterministic scriptLabel tracking and bounded auto-fit."
+    },
+    {
+      "kind": "table",
+      "kicker": "EXECUTIVE COMPARISON",
+      "title": "Native capabilities added between v3.0 and v4.0",
+      "headers": ["Capability", "v3.0", "v3.5", "v4.0"],
+      "rows": [
+        ["Editorial archetypes", "18 types", "20 types", "21 (+modular)"],
+        ["Master pages", "Manual", "Parent Pages", "Parent Pages"],
+        ["Incremental editing", "Re-render", "update_slide", "Visual loop"],
+        ["Bridge platforms", "Windows", "Windows", "Win + macOS"]
+      ],
+      "highlightCol": 3,
+      "body": "Table built with native **TableStyles** and crisp horizontal editorial rules."
+    },
+    {
+      "kind": "evidence",
+      "chartType": "line",
+      "kicker": "TREND",
+      "title": "Design system adoption grew every quarter",
+      "unit": "decks",
+      "values": [
+        { "label": "Q1", "value": 12 },
+        { "label": "Q2", "value": 24 },
+        { "label": "Q3", "value": 38 },
+        { "label": "Q4", "value": 56, "highlight": true }
+      ],
+      "source": "Illustrative v4.0 data"
+    },
+    {
+      "kind": "evidence",
+      "chartType": "stacked",
+      "kicker": "DISTRIBUTION",
+      "title": "Time goes into narrative and curation, not formatting",
+      "unit": "hrs",
+      "values": [
+        { "label": "Narrative", "value": 45, "highlight": true },
+        { "label": "Curation", "value": 30 },
+        { "label": "Review", "value": 15 },
+        { "label": "Layout", "value": 10 }
+      ],
+      "source": "Illustrative v4.0 data"
+    },
+    {
+      "kind": "evidence",
+      "chartType": "funnel",
+      "kicker": "CONVERSION",
+      "title": "The approval funnel sustains high committee pass rates",
+      "unit": "prop.",
+      "values": [
+        { "label": "Initial brief", "value": 100, "highlight": true },
+        { "label": "Approved outline", "value": 82 },
+        { "label": "Validated render", "value": 71 },
+        { "label": "Final approval", "value": 58 }
+      ],
+      "source": "Illustrative v4.0 data"
+    },
+    {
+      "kind": "evidence",
+      "chartType": "donut",
+      "kicker": "NATIVE SVG CHART",
+      "title": "The strategic core covers most key deliveries",
+      "unit": "u",
+      "values": [
+        { "label": "Strategy", "value": 48, "highlight": true },
+        { "label": "Architecture", "value": 28 },
+        { "label": "Research", "value": 16 },
+        { "label": "Brand", "value": 8 }
+      ],
+      "source": "Illustrative v4.0 data"
+    },
+    {
+      "kind": "gallery",
+      "layout": "diptych",
+      "kicker": "DIPTYCH GALLERY",
+      "title": "Native support for diptychs and 2×2 photo grids",
+      "images": [
+        { "caption": "01 · Prior state / Base plan" },
+        { "caption": "02 · Final intervention / Photography" }
+      ]
+    },
+    {
+      "kind": "modular",
+      "grid": "8+4",
+      "kicker": "MODULAR BLOCKS (8+4)",
+      "title": "Combine charts, KPIs, and callouts on a 12-column grid",
+      "blocks": [
+        {
+          "type": "chart",
+          "title": "Impact by stream",
+          "unit": "%",
+          "values": [
+            { "label": "Narrative clarity", "value": 92, "highlight": true },
+            { "label": "Visual consistency", "value": 88 },
+            { "label": "Delivery speed", "value": 76 }
+          ]
+        },
+        {
+          "type": "callout",
+          "kicker": "KEY v4.0",
+          "text": "*Modular* blocks coexist with the 18 classic archetypes without losing alignment."
+        }
+      ]
+    },
+    {
+      "kind": "close",
+      "kicker": "CLOSE",
+      "title": "Editorial system ready for real production",
+      "body": "Try **plan_from_markdown**, *brand_profile* presets, **update_slide**, and **audit_visual** on your projects.",
+      "actions": [
+        "Import outlines with plan_from_markdown",
+        "Save identity with save_brand_profile",
+        "Audit and patch slides with update_slide"
+      ],
+      "meta": "editorial-indesign v4.0.0 · Adobe InDesign"
+    }
+  ]
+}

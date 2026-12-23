@@ -1,0 +1,16 @@
+{
+  "name": "editorial-indesign",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Editorial design system, narrative storytelling framework, and portable MCP server for creating high-craft presentations in Adobe InDesign from Antigravity, Claude Code, and Codex.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test.mjs",
+    "test:indesign": "node scripts/smoke-indesign.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "title": "Editorial InDesign v2.1",
+  "brief": "Reference deck featuring the 12 core editorial archetypes and the proposal narrative arc.",
+  "theme": "swiss",
+  "format": "16:9",
+  "narrative": "proposal",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "EDITORIAL SYSTEM v2.1",
+      "title": "Studio-grade presentations inside Adobe InDesign",
+      "body": "A visual and narrative strategy for crafting editable documents with clarity and consistency.",
+      "meta": "12-Archetype Reference · Adobe InDesign"
+    },
+    {
+      "kind": "statement",
+      "kicker": "DIAGNOSIS",
+      "title": "Audiences decide within ten seconds whether to keep reading",
+      "body": "Cluttered layouts dilute important decisions. An editorial system brings discipline to the grid, typography, and pacing.",
+      "callout": "One idea per slide. One functional accent. Light/dark polarity.",
+      "notes": "Explain the real cost of visual friction during executive reviews."
+    },
+    {
+      "kind": "section",
+      "number": "01",
+      "kicker": "CHAPTER ONE",
+      "title": "Evidence and visual architecture",
+      "body": "Combining data, contrast, and structure to sustain an argument."
+    },
+    {
+      "kind": "metrics",
+      "kicker": "CORE SYSTEM",
+      "title": "One engine maintains coherence across every format",
+      "items": [
+        { "value": "8", "unit": "themes", "label": "Design systems", "detail": "8 semantic tokens with WCAG AA contrast" },
+        { "value": "12", "unit": "types", "label": "Core archetypes", "detail": "Cover opening, data, process, and close" },
+        { "value": "4", "unit": "fmt", "label": "Adaptive formats", "detail": "16:9, 16:10, 4:3, and A4 landscape" }
+      ],
+      "source": "editorial-indesign specification"
+    },
+    {
+      "kind": "evidence",
+      "kicker": "READING COMPARISON",
+      "title": "Editorial hierarchy multiplies message retention",
+      "unit": "%",
+      "values": [
+        { "label": "Editorial deck", "value": 82, "highlight": true },
+        { "label": "Standard template", "value": 51 },
+        { "label": "Plain document", "value": 26 }
+      ],
+      "body": "Structuring every slide around a single idea improves comprehension and speeds up decisions.",
+      "source": "Illustrative verification data"
+    },
+    {
+      "kind": "comparison",
+      "kicker": "SCENARIOS",
+      "title": "Two paths to roll out the editorial system",
+      "columns": [
+        { "title": "Incremental path", "bullets": ["Gradual template refinement", "Lower initial friction", "First deliverables in 6 weeks"] },
+        { "title": "Integrated system", "highlight": true, "bullets": ["Unified editorial identity", "MCP + PNG/PDF export", "Direct scale across the whole team"] }
+      ]
+    },
+    {
+      "kind": "timeline",
+      "kicker": "ROADMAP",
+      "title": "Staged rollout across four phases",
+      "items": [
+        { "phase": "PHASE 01", "title": "Diagnosis", "text": "Audience, goal, and real sources." },
+        { "phase": "PHASE 02", "title": "Narrative", "text": "Arc and action headlines." },
+        { "phase": "PHASE 03", "title": "Validation", "text": "WCAG, rhythm, and text lengths." },
+        { "phase": "PHASE 04", "title": "InDesign", "text": "Native INDD, PDF, and PNG." }
+      ]
+    },
+    {
+      "kind": "process",
+      "kicker": "METHODOLOGY",
+      "title": "Repeatable workflow from brief to visual review",
+      "steps": [
+        { "step": "01", "title": "Brief", "text": "Capture objective, audience, and assets." },
+        { "step": "02", "title": "Outline", "text": "Sequence acts and light/dark rhythm." },
+        { "step": "03", "title": "Validate", "text": "Fix contrast and copy lengths." },
+        { "step": "04", "title": "Audit", "text": "Review overflows and final PNGs." }
+      ]
+    },
+    {
+      "kind": "matrix",
+      "kicker": "PRIORITIZATION",
+      "title": "Focus on high-impact, fast-adoption initiatives",
+      "xAxis": "IMPLEMENTATION EFFORT →",
+      "yAxis": "IMPACT",
+      "quadrants": [
+        { "tag": "DO NOW", "title": "Core templates", "text": "Cover, thesis, metrics, and close." },
+        { "tag": "PLAN", "title": "Brand libraries", "text": "Corporate styles and swatches." },
+        { "tag": "MAINTAIN", "title": "Short guide", "text": "Tone and contrast standards." },
+        { "tag": "DROP", "title": "Ornament", "text": "Effects without narrative function." }
+      ]
+    },
+    {
+      "kind": "quote",
+      "quote": "Editorial design is not about decorating information; it is about making thought visible.",
+      "source": "Editorial Direction",
+      "meta": "Guiding principle of the system"
+    },
+    {
+      "kind": "image",
+      "layout": "split-right",
+      "kicker": "VISUAL CASE",
+      "title": "Every image breathes inside a disciplined grid",
+      "body": "When final photography is not yet available, the engine reserves a clean, proportioned placeholder without breaking balance."
+    },
+    {
+      "kind": "close",
+      "kicker": "DECISION",
+      "title": "One plugin for Antigravity, Claude Code, and Codex",
+      "body": "Preserves editable layers, paragraph styles, and color swatches in Adobe InDesign.",
+      "actions": [
+        "Choose one of the 8 editorial systems",
+        "Define the narrative arc and real data",
+        "Validate, render, and inspect the PNGs"
+      ],
+      "meta": "editorial-indesign v2.1 · Zero dependencies"
+    }
+  ]
+}

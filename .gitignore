@@ -1,0 +1,9 @@
+node_modules/
+.smoke-out/
+.verify-v4/
+*.indd
+*.idml
+*.pdf
+*.png
+.DS_Store
+Thumbs.db

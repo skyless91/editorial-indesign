@@ -1,0 +1,113 @@
+{
+  "title": "River Pavilion · v3.0",
+  "brief": "Reference architectural presentation using strategic-architectural and the 6 v3.0 spatial archetypes.",
+  "theme": "strategic-architectural",
+  "format": "16:9",
+  "narrative": "architectural",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "ARCHITECTURAL PROJECT · v3.0",
+      "title": "River Pavilion: civic space, active void, and strategy",
+      "body": "An urban and architectural proposal structured with the 6 spatial archetypes of Editorial InDesign.",
+      "meta": "International Competition · Direction 03 Strategic / Architectural"
+    },
+    {
+      "kind": "index",
+      "kicker": "STRUCTURE",
+      "title": "Index",
+      "body": "Five core editorial and spatial chapters integrated directly inside InDesign.",
+      "entries": [
+        { "number": "01", "title": "Urban problem and opportunity", "page": "03" },
+        { "number": "02", "title": "Conceptual model and pillars", "page": "04" },
+        { "number": "03", "title": "Analytical network of centralities", "page": "05" },
+        { "number": "04", "title": "Exploded axonometric layers", "page": "06" },
+        { "number": "05", "title": "Transformation sequence", "page": "07" }
+      ]
+    },
+    {
+      "kind": "problem-opportunity",
+      "kicker": "DIAGNOSIS",
+      "title": "From a fragmented urban edge to a continuous civic corridor",
+      "problem": {
+        "label": "CURRENT SITUATION",
+        "title": "Isolated infrastructure",
+        "bullets": [
+          "Physical barrier between district and river",
+          "Underused public waterfront",
+          "Lack of shade and continuity"
+        ]
+      },
+      "opportunity": {
+        "label": "OPPORTUNITY",
+        "title": "Permeable green plinth",
+        "bullets": [
+          "Links three key civic landmarks",
+          "Activates public life all day",
+          "Integrates drainage and planted roof"
+        ]
+      }
+    },
+    {
+      "kind": "diagram-conceptual",
+      "kicker": "GUIDING CONCEPT",
+      "title": "Three systems converge into a single civic space",
+      "circles": ["CIVIC LIFE", "ECOLOGY", "MOBILITY"],
+      "pillars": [
+        { "title": "Civic fabric", "text": "Open program for culture, reading, and neighborhood gathering." },
+        { "title": "Green infrastructure", "text": "Planted canopy and passive rainwater harvesting." },
+        { "title": "Active connectivity", "text": "Direct pedestrian and cycling link toward the park.", "highlight": true }
+      ]
+    },
+    {
+      "kind": "map-analytical",
+      "kicker": "TERRITORY",
+      "title": "Network of centralities and pedestrian axes",
+      "nodes": [
+        { "label": "NODE A · PAVILION", "x": 28, "y": 54, "kind": "accent" },
+        { "label": "NODE B · PLAZA", "x": 74, "y": 50, "kind": "ink" },
+        { "label": "NODE C · STATION", "x": 62, "y": 76, "kind": "muted" }
+      ],
+      "links": [[0, 1], [0, 2]],
+      "legend": [
+        { "kind": "accent", "label": "Priority intervention" },
+        { "kind": "ink", "label": "Existing civic landmark" },
+        { "kind": "muted", "label": "Future phase connection" }
+      ],
+      "body": "The primary axis shortens walking distance by 35 % and reconnects both riverbanks."
+    },
+    {
+      "kind": "axonometric",
+      "kicker": "SPATIAL SYSTEM",
+      "title": "Exploded axonometric of roof, active void, and plinth",
+      "layers": [
+        { "number": "01", "label": "GREEN ROOF" },
+        { "number": "02", "label": "ACTIVE VOID", "highlight": true },
+        { "number": "03", "label": "CIVIC PLINTH" }
+      ]
+    },
+    {
+      "kind": "sequence",
+      "kicker": "TRANSFORMATION",
+      "title": "From closed massing to a porous, habitable building",
+      "frames": [
+        { "step": "01", "label": "BASE", "caption": "Compact zoning envelope." },
+        { "step": "02", "label": "SUBTRACTION", "caption": "Upper court for daylight." },
+        { "step": "03", "label": "ACTIVE VOID", "caption": "Civic opening toward the river." },
+        { "step": "04", "label": "ECOLOGY", "caption": "Planted roof and microclimate." }
+      ]
+    },
+    {
+      "kind": "close",
+      "kicker": "NEXT STEPS",
+      "title": "Approve schematic design and open detailed engineering",
+      "body": "The spatial strategy is validated and ready for technical and engineering coordination.",
+      "actions": [
+        "Confirm program and footprint with committee",
+        "Lock water-efficiency performance targets",
+        "Launch detailed design documentation"
+      ],
+      "meta": "editorial-indesign v3.0 · Direction 03 Strategic / Architectural"
+    }
+  ]
+}

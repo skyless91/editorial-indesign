@@ -1,0 +1,12 @@
+{
+  "name": "editorial-indesign",
+  "displayName": "Editorial InDesign",
+  "version": "4.0.0",
+  "description": "Editorial suite v4.0 for Adobe InDesign (Windows/macOS): 8 design systems, 21 archetypes (native tables, galleries, modular blocks, SVG charts), Parent Pages, Character Styles, brand_profile, incremental update_slide, IDML/interactive PDF, and visual audit.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Create an architectural presentation using strategic-architectural: cover, index, analytical map, axonometric, and sequence",
+    "Design an editorial proposal using conceptual-editorial and export it to INDD with PNG previews",
+    "Inspect my Adobe InDesign installation and list the 8 design systems, 21 archetypes, and 7 narrative arcs"
+  ]
+}
